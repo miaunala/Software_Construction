@@ -1,0 +1,94 @@
+
+----------------[Iteration: 1]-----------------
+
+      a    b    c    d    e    f    g    h
+  +------------------------------------------+
+8 | [   ][   ][   ][   ][   ][   ][   ][   ] | 8
+7 | [W_P][   ][R_P][   ][   ][   ][   ][   ] | 7
+6 | [   ][W_P][   ][R_P][   ][   ][   ][   ] | 6
+5 | [   ][   ][W_P][   ][R_P][   ][   ][   ] | 5
+4 | [   ][   ][   ][W_P][   ][R_P][   ][   ] | 4
+3 | [   ][   ][   ][   ][W_P][   ][   ][   ] | 3
+2 | [   ][   ][   ][   ][   ][R_P][   ][R_P] | 2
+1 | [   ][   ][   ][   ][   ][   ][   ][   ] | 1
+  +------------------------------------------+
+      a    b    c    d    e    f    g    h
+
+Red pieces
+----------
+|01| |row=1,colum=2,RED,false|
+|02| |row=2,colum=3,RED,false|
+|03| |row=3,colum=4,RED,false|
+|04| |row=4,colum=5,RED,false|
+|05| |row=6,colum=5,RED,false|
+|06| |row=6,colum=7,RED,false|
+
+White pieces
+------------
+|01| |row=1,colum=0,WHITE,false|
+|02| |row=2,colum=1,WHITE,false|
+|03| |row=3,colum=2,WHITE,false|
+|04| |row=4,colum=3,WHITE,false|
+|05| |row=5,colum=4,WHITE,false|
+
+----------------[Iteration: 2]-----------------
+
+      a    b    c    d    e    f    g    h
+  +------------------------------------------+
+8 | [   ][   ][   ][   ][   ][   ][   ][   ] | 8
+7 | [W_P][   ][R_P][   ][   ][   ][   ][   ] | 7
+6 | [   ][W_P][   ][R_P][   ][   ][   ][   ] | 6
+5 | [   ][   ][W_P][   ][R_P][   ][W_P][   ] | 5
+4 | [   ][   ][   ][W_P][   ][   ][   ][   ] | 4
+3 | [   ][   ][   ][   ][   ][   ][   ][   ] | 3
+2 | [   ][   ][   ][   ][   ][R_P][   ][R_P] | 2
+1 | [   ][   ][   ][   ][   ][   ][   ][   ] | 1
+  +------------------------------------------+
+      a    b    c    d    e    f    g    h
+
+Red pieces
+----------
+|01| |row=1,colum=2,RED,false|
+|02| |row=2,colum=3,RED,false|
+|03| |row=3,colum=4,RED,false|
+|04| |row=6,colum=5,RED,false|
+|05| |row=6,colum=7,RED,false|
+
+White pieces
+------------
+|01| |row=1,colum=0,WHITE,false|
+|02| |row=2,colum=1,WHITE,false|
+|03| |row=3,colum=2,WHITE,false|
+|04| |row=3,colum=6,WHITE,false|
+|05| |row=4,colum=3,WHITE,false|
+
+----------------[Iteration: 3]-----------------
+
+      a    b    c    d    e    f    g    h
+  +------------------------------------------+
+8 | [   ][   ][   ][   ][   ][   ][   ][   ] | 8
+7 | [W_P][   ][R_K][   ][   ][   ][   ][   ] | 7
+6 | [   ][W_P][   ][R_P][   ][   ][   ][   ] | 6
+5 | [   ][   ][W_P][   ][R_P][   ][W_P][   ] | 5
+4 | [   ][   ][   ][W_P][   ][   ][   ][   ] | 4
+3 | [   ][   ][   ][   ][   ][   ][   ][   ] | 3
+2 | [   ][   ][   ][   ][   ][R_P][   ][   ] | 2
+1 | [   ][   ][   ][   ][   ][   ][R_K][   ] | 1
+  +------------------------------------------+
+      a    b    c    d    e    f    g    h
+
+Red pieces
+----------
+|01| |row=1,colum=2,RED,true|
+|02| |row=2,colum=3,RED,false|
+|03| |row=3,colum=4,RED,false|
+|04| |row=6,colum=5,RED,false|
+|05| |row=7,colum=6,RED,true|
+
+White pieces
+------------
+|01| |row=1,colum=0,WHITE,false|
+|02| |row=2,colum=1,WHITE,false|
+|03| |row=3,colum=2,WHITE,false|
+|04| |row=3,colum=6,WHITE,false|
+|05| |row=4,colum=3,WHITE,false|

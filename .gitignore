@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
